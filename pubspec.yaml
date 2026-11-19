@@ -6,8 +6,8 @@ publish_to: "none"
 version: 1.6.1+55
 
 environment:
-  sdk: ">=3.13.7 <4.0.0"
-  flutter: "^3.47.9"
+  sdk: ">=3.14.0 <4.0.0"
+  flutter: "^3.50.0"
 
 dependencies:
   # Flutter SDK
@@ -18,7 +18,7 @@ dependencies:
 
   # State management & navigation
   flutter_riverpod: ^3.5.0
-  go_router: ^18.1.3
+  go_router: ^18.1.4
 
   # Local storage
   isar_community: ^3.4.1
@@ -41,7 +41,7 @@ dependencies:
   quick_actions: ^1.1.1
 
   # Notifications
-  flutter_local_notifications: ^23.0.0
+  flutter_local_notifications: ^23.0.3
 
   # UI & theming
   gap: ^3.1.0
@@ -56,24 +56,30 @@ dependencies:
   sleek_circular_slider: ^2.1.0
   table_calendar: ^3.3.0
   flutter_heatmap_calendar: ^1.0.5
-  fl_chart: ^1.3.0
-  material_ui: ^1.10.0
+  fl_chart: ^1.3.1
+  material_ui: ^1.11.1
 
   # CalDAV
   caldav: ^1.5.0
   flutter_secure_storage: ^11.2.0
 
   # Platform & utilities
-  archive: ^4.6.0
+  archive: ^4.7.1
   device_info_plus: ^13.3.0
   display_mode: ^0.0.2
   file_selector: ^1.1.0
-  flag_secure: ^2.0.2
+  flag_secure: ^2.1.0
   package_info_plus: ^10.2.2
   restart_app: ^1.10.2
   url_launcher: ^6.3.3
   android_intent_plus: ^6.1.0
   device_calendar_plus: ^0.12.0
+
+# path_provider_android 2.3.x (JNI) breaks with jni 1.2.0: Context.type has no
+# className, so FindClass gets "Landroid/content/Context;" and crashes at startup
+# when opening Isar via getApplicationSupportDirectory().
+dependency_overrides:
+  path_provider_android: 2.2.23
 
 dev_dependencies:
   # Testing
