@@ -75,12 +75,6 @@ dependencies:
   android_intent_plus: ^6.1.0
   device_calendar_plus: ^0.12.0
 
-# path_provider_android 2.3.x (JNI) breaks with jni 1.2.0: Context.type has no
-# className, so FindClass gets "Landroid/content/Context;" and crashes at startup
-# when opening Isar via getApplicationSupportDirectory().
-dependency_overrides:
-  path_provider_android: 2.2.23
-
 dev_dependencies:
   # Testing
   flutter_test:
