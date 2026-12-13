@@ -150,7 +150,6 @@ class TranslationsItIt extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => 'Sabbia';
 	@override String get color_palette_sky => 'Celeste';
 	@override String get color_palette_slate => 'Ardesia';
-	@override String get color_palette_system_hint => 'Colori di sistema attivi';
 	@override String get color_palette_teal => 'Verde acqua';
 	@override String get color_palette_turquoise => 'Turchese';
 	@override String get color_palette_violet => 'Violetto';
@@ -550,7 +549,6 @@ extension on TranslationsItIt {
 			'color_palette_sand' => 'Sabbia',
 			'color_palette_sky' => 'Celeste',
 			'color_palette_slate' => 'Ardesia',
-			'color_palette_system_hint' => 'Colori di sistema attivi',
 			'color_palette_teal' => 'Verde acqua',
 			'color_palette_turquoise' => 'Turchese',
 			'color_palette_violet' => 'Violetto',

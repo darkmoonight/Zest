@@ -150,7 +150,6 @@ class TranslationsFrFr extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => 'Sable';
 	@override String get color_palette_sky => 'Ciel';
 	@override String get color_palette_slate => 'Ardoise';
-	@override String get color_palette_system_hint => 'Couleurs système utilisées';
 	@override String get color_palette_teal => 'Sarcelle';
 	@override String get color_palette_turquoise => 'Turquoise';
 	@override String get color_palette_violet => 'Violet';
@@ -550,7 +549,6 @@ extension on TranslationsFrFr {
 			'color_palette_sand' => 'Sable',
 			'color_palette_sky' => 'Ciel',
 			'color_palette_slate' => 'Ardoise',
-			'color_palette_system_hint' => 'Couleurs système utilisées',
 			'color_palette_teal' => 'Sarcelle',
 			'color_palette_turquoise' => 'Turquoise',
 			'color_palette_violet' => 'Violet',

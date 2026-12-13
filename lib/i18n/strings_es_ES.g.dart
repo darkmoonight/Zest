@@ -150,7 +150,6 @@ class TranslationsEsEs extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => 'Arena';
 	@override String get color_palette_sky => 'Cielo';
 	@override String get color_palette_slate => 'Pizarra';
-	@override String get color_palette_system_hint => 'Colores del sistema activos';
 	@override String get color_palette_teal => 'Verde azulado';
 	@override String get color_palette_turquoise => 'Turquesa';
 	@override String get color_palette_violet => 'Violeta';
@@ -550,7 +549,6 @@ extension on TranslationsEsEs {
 			'color_palette_sand' => 'Arena',
 			'color_palette_sky' => 'Cielo',
 			'color_palette_slate' => 'Pizarra',
-			'color_palette_system_hint' => 'Colores del sistema activos',
 			'color_palette_teal' => 'Verde azulado',
 			'color_palette_turquoise' => 'Turquesa',
 			'color_palette_violet' => 'Violeta',

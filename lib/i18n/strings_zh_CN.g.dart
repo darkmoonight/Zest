@@ -150,7 +150,6 @@ class TranslationsZhCn extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => '沙';
 	@override String get color_palette_sky => '天蓝';
 	@override String get color_palette_slate => '石板灰';
-	@override String get color_palette_system_hint => '使用系统颜色';
 	@override String get color_palette_teal => '蓝绿色';
 	@override String get color_palette_turquoise => '绿松石';
 	@override String get color_palette_violet => '紫罗兰';
@@ -550,7 +549,6 @@ extension on TranslationsZhCn {
 			'color_palette_sand' => '沙',
 			'color_palette_sky' => '天蓝',
 			'color_palette_slate' => '石板灰',
-			'color_palette_system_hint' => '使用系统颜色',
 			'color_palette_teal' => '蓝绿色',
 			'color_palette_turquoise' => '绿松石',
 			'color_palette_violet' => '紫罗兰',

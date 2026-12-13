@@ -150,7 +150,6 @@ class TranslationsRuRu extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => 'Песочный';
 	@override String get color_palette_sky => 'Небесный';
 	@override String get color_palette_slate => 'Серый';
-	@override String get color_palette_system_hint => 'Используются системные цвета';
 	@override String get color_palette_teal => 'Бирюзовый';
 	@override String get color_palette_turquoise => 'Лазурный';
 	@override String get color_palette_violet => 'Фиалковый';
@@ -550,7 +549,6 @@ extension on TranslationsRuRu {
 			'color_palette_sand' => 'Песочный',
 			'color_palette_sky' => 'Небесный',
 			'color_palette_slate' => 'Серый',
-			'color_palette_system_hint' => 'Используются системные цвета',
 			'color_palette_teal' => 'Бирюзовый',
 			'color_palette_turquoise' => 'Лазурный',
 			'color_palette_violet' => 'Фиалковый',

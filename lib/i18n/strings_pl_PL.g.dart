@@ -150,7 +150,6 @@ class TranslationsPlPl extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => 'Piaskowy';
 	@override String get color_palette_sky => 'Błękit';
 	@override String get color_palette_slate => 'Łupkowy';
-	@override String get color_palette_system_hint => 'Używane kolory systemowe';
 	@override String get color_palette_teal => 'Morski';
 	@override String get color_palette_turquoise => 'Turkusowy';
 	@override String get color_palette_violet => 'Fiołek';
@@ -550,7 +549,6 @@ extension on TranslationsPlPl {
 			'color_palette_sand' => 'Piaskowy',
 			'color_palette_sky' => 'Błękit',
 			'color_palette_slate' => 'Łupkowy',
-			'color_palette_system_hint' => 'Używane kolory systemowe',
 			'color_palette_teal' => 'Morski',
 			'color_palette_turquoise' => 'Turkusowy',
 			'color_palette_violet' => 'Fiołek',

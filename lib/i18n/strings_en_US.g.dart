@@ -363,9 +363,6 @@ class Translations with BaseTranslations<AppLocale, Translations> {
 	/// en-US: 'Slate'
 	String get color_palette_slate => 'Slate';
 
-	/// en-US: 'Using system colors'
-	String get color_palette_system_hint => 'Using system colors';
-
 	/// en-US: 'Teal'
 	String get color_palette_teal => 'Teal';
 
@@ -1328,7 +1325,6 @@ extension on Translations {
 			'color_palette_sand' => 'Sand',
 			'color_palette_sky' => 'Sky',
 			'color_palette_slate' => 'Slate',
-			'color_palette_system_hint' => 'Using system colors',
 			'color_palette_teal' => 'Teal',
 			'color_palette_turquoise' => 'Turquoise',
 			'color_palette_violet' => 'Violet',

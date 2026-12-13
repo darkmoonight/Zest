@@ -150,7 +150,6 @@ class TranslationsViVn extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => 'Cát';
 	@override String get color_palette_sky => 'Xanh trời';
 	@override String get color_palette_slate => 'Xám đá';
-	@override String get color_palette_system_hint => 'Đang dùng màu hệ thống';
 	@override String get color_palette_teal => 'Xanh mòng két';
 	@override String get color_palette_turquoise => 'Ngọc lam';
 	@override String get color_palette_violet => 'Tím violet';
@@ -550,7 +549,6 @@ extension on TranslationsViVn {
 			'color_palette_sand' => 'Cát',
 			'color_palette_sky' => 'Xanh trời',
 			'color_palette_slate' => 'Xám đá',
-			'color_palette_system_hint' => 'Đang dùng màu hệ thống',
 			'color_palette_teal' => 'Xanh mòng két',
 			'color_palette_turquoise' => 'Ngọc lam',
 			'color_palette_violet' => 'Tím violet',

@@ -150,7 +150,6 @@ class TranslationsPtPt extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => 'Areia';
 	@override String get color_palette_sky => 'Céu';
 	@override String get color_palette_slate => 'Ardósia';
-	@override String get color_palette_system_hint => 'Cores do sistema ativas';
 	@override String get color_palette_teal => 'Verde-azulado';
 	@override String get color_palette_turquoise => 'Turquesa';
 	@override String get color_palette_violet => 'Violeta';
@@ -550,7 +549,6 @@ extension on TranslationsPtPt {
 			'color_palette_sand' => 'Areia',
 			'color_palette_sky' => 'Céu',
 			'color_palette_slate' => 'Ardósia',
-			'color_palette_system_hint' => 'Cores do sistema ativas',
 			'color_palette_teal' => 'Verde-azulado',
 			'color_palette_turquoise' => 'Turquesa',
 			'color_palette_violet' => 'Violeta',

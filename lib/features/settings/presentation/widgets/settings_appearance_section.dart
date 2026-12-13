@@ -84,7 +84,8 @@ class _SettingsAppearanceSectionState
             actions.saveSettingsOptimistic(mutate: (s) => s.isImage = value);
           },
         ),
-        _buildColorPaletteTile(context, settings, materialColor, colorPalette),
+        if (!materialColor)
+          _buildColorPaletteTile(context, settings, colorPalette),
         for (final def in settingAppearanceCatalogPickers)
           if (def.titleKey != 'colorPalette')
             _buildCatalogTile(context, settings, def, appFont),
@@ -96,29 +97,17 @@ class _SettingsAppearanceSectionState
   SettingsTile _buildColorPaletteTile(
     BuildContext context,
     AppSettings settings,
-    bool materialColor,
     String colorPalette,
   ) {
-    final disabled = materialColor;
-    final muted = Theme.of(context).colorScheme.onSurface
-        .withValues(alpha: 0.38);
-
     return SettingsTile(
-      leading: const Icon(IconsaxPlusLinear.color_swatch),
+      leading: AppColorPalette.previewLeading(colorPalette),
       title: 'colorPalette',
-      subtitle: disabled ? 'colorPaletteSystemHint' : null,
-      value: disabled
-          ? null
-          : AppColorPalette.label(AppColorPalette.resolve(colorPalette)),
-      titleColor: disabled ? muted : null,
-      iconColor: disabled ? muted : null,
-      onTap: disabled
-          ? null
-          : () => _showCatalogDialog(
-              context,
-              settingAppearanceCatalogPickers.first,
-              settings,
-            ),
+      value: AppColorPalette.label(AppColorPalette.resolve(colorPalette)),
+      onTap: () => _showCatalogDialog(
+        context,
+        settingAppearanceCatalogPickers.first,
+        settings,
+      ),
     );
   }
 

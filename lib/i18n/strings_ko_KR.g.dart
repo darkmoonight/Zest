@@ -150,7 +150,6 @@ class TranslationsKoKr extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => '모래';
 	@override String get color_palette_sky => '하늘';
 	@override String get color_palette_slate => '슬레이트';
-	@override String get color_palette_system_hint => '시스템 색상 사용 중';
 	@override String get color_palette_teal => '청록';
 	@override String get color_palette_turquoise => '터키즈';
 	@override String get color_palette_violet => '바이올렛';
@@ -550,7 +549,6 @@ extension on TranslationsKoKr {
 			'color_palette_sand' => '모래',
 			'color_palette_sky' => '하늘',
 			'color_palette_slate' => '슬레이트',
-			'color_palette_system_hint' => '시스템 색상 사용 중',
 			'color_palette_teal' => '청록',
 			'color_palette_turquoise' => '터키즈',
 			'color_palette_violet' => '바이올렛',

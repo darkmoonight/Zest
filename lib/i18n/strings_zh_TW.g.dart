@@ -150,7 +150,6 @@ class TranslationsZhTw extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => '沙';
 	@override String get color_palette_sky => '天藍';
 	@override String get color_palette_slate => '石板灰';
-	@override String get color_palette_system_hint => '使用系統顏色';
 	@override String get color_palette_teal => '藍綠色';
 	@override String get color_palette_turquoise => '綠松石';
 	@override String get color_palette_violet => '紫羅蘭';
@@ -550,7 +549,6 @@ extension on TranslationsZhTw {
 			'color_palette_sand' => '沙',
 			'color_palette_sky' => '天藍',
 			'color_palette_slate' => '石板灰',
-			'color_palette_system_hint' => '使用系統顏色',
 			'color_palette_teal' => '藍綠色',
 			'color_palette_turquoise' => '綠松石',
 			'color_palette_violet' => '紫羅蘭',

@@ -150,7 +150,6 @@ class TranslationsDeDe extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => 'Sand';
 	@override String get color_palette_sky => 'Himmelblau';
 	@override String get color_palette_slate => 'Schiefer';
-	@override String get color_palette_system_hint => 'Systemfarben aktiv';
 	@override String get color_palette_teal => 'Blaugrün';
 	@override String get color_palette_turquoise => 'Türkis';
 	@override String get color_palette_violet => 'Veilchen';
@@ -550,7 +549,6 @@ extension on TranslationsDeDe {
 			'color_palette_sand' => 'Sand',
 			'color_palette_sky' => 'Himmelblau',
 			'color_palette_slate' => 'Schiefer',
-			'color_palette_system_hint' => 'Systemfarben aktiv',
 			'color_palette_teal' => 'Blaugrün',
 			'color_palette_turquoise' => 'Türkis',
 			'color_palette_violet' => 'Veilchen',

@@ -150,7 +150,6 @@ class TranslationsTrTr extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => 'Kum';
 	@override String get color_palette_sky => 'Gök';
 	@override String get color_palette_slate => 'Arduvaz';
-	@override String get color_palette_system_hint => 'Sistem renkleri kullanılıyor';
 	@override String get color_palette_teal => 'Camgöbeği';
 	@override String get color_palette_turquoise => 'Turkuaz';
 	@override String get color_palette_violet => 'Menekşe';
@@ -550,7 +549,6 @@ extension on TranslationsTrTr {
 			'color_palette_sand' => 'Kum',
 			'color_palette_sky' => 'Gök',
 			'color_palette_slate' => 'Arduvaz',
-			'color_palette_system_hint' => 'Sistem renkleri kullanılıyor',
 			'color_palette_teal' => 'Camgöbeği',
 			'color_palette_turquoise' => 'Turkuaz',
 			'color_palette_violet' => 'Menekşe',

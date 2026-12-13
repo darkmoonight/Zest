@@ -150,7 +150,6 @@ class TranslationsFaIr extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => 'شن';
 	@override String get color_palette_sky => 'آسمانی';
 	@override String get color_palette_slate => 'سربی';
-	@override String get color_palette_system_hint => 'رنگ‌های سیستم فعال است';
 	@override String get color_palette_teal => 'فیروزه‌ای';
 	@override String get color_palette_turquoise => 'فیروزه';
 	@override String get color_palette_violet => 'بنفش ارغوانی';
@@ -550,7 +549,6 @@ extension on TranslationsFaIr {
 			'color_palette_sand' => 'شن',
 			'color_palette_sky' => 'آسمانی',
 			'color_palette_slate' => 'سربی',
-			'color_palette_system_hint' => 'رنگ‌های سیستم فعال است',
 			'color_palette_teal' => 'فیروزه‌ای',
 			'color_palette_turquoise' => 'فیروزه',
 			'color_palette_violet' => 'بنفش ارغوانی',

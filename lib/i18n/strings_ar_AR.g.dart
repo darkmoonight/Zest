@@ -150,7 +150,6 @@ class TranslationsArAr extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => 'رملي';
 	@override String get color_palette_sky => 'سماوي';
 	@override String get color_palette_slate => 'رمادي';
-	@override String get color_palette_system_hint => 'استخدام ألوان النظام';
 	@override String get color_palette_teal => 'أزرق مخضر';
 	@override String get color_palette_turquoise => 'فيروزي';
 	@override String get color_palette_violet => 'بنفسجي فاتح';
@@ -550,7 +549,6 @@ extension on TranslationsArAr {
 			'color_palette_sand' => 'رملي',
 			'color_palette_sky' => 'سماوي',
 			'color_palette_slate' => 'رمادي',
-			'color_palette_system_hint' => 'استخدام ألوان النظام',
 			'color_palette_teal' => 'أزرق مخضر',
 			'color_palette_turquoise' => 'فيروزي',
 			'color_palette_violet' => 'بنفسجي فاتح',

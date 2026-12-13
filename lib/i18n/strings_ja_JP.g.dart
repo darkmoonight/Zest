@@ -150,7 +150,6 @@ class TranslationsJaJp extends Translations with BaseTranslations<AppLocale, Tra
 	@override String get color_palette_sand => '砂';
 	@override String get color_palette_sky => '空色';
 	@override String get color_palette_slate => 'スレート';
-	@override String get color_palette_system_hint => 'システムの色を使用中';
 	@override String get color_palette_teal => 'ティール';
 	@override String get color_palette_turquoise => 'ターコイズ';
 	@override String get color_palette_violet => 'スミレ';
@@ -550,7 +549,6 @@ extension on TranslationsJaJp {
 			'color_palette_sand' => '砂',
 			'color_palette_sky' => '空色',
 			'color_palette_slate' => 'スレート',
-			'color_palette_system_hint' => 'システムの色を使用中',
 			'color_palette_teal' => 'ティール',
 			'color_palette_turquoise' => 'ターコイズ',
 			'color_palette_violet' => 'スミレ',
